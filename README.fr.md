@@ -42,6 +42,8 @@ En ligne de commande : `clavier-garde basculer|on|off|etat` (`on` = clavier rall
 
 ## Installation
 
+**Télécharger :** [dernière version](https://github.com/glime32/kde-tablette-outils/releases/latest), déjà compilé pour Linux x86-64.
+
 ```bash
 git clone https://github.com/glime32/kde-tablette-outils
 cd kde-tablette-outils

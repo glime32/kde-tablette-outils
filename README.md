@@ -42,6 +42,8 @@ Command line: `clavier-garde basculer|on|off|etat` (`on` = keyboard back on) or 
 
 ## Install
 
+**Download:** [latest release](https://github.com/glime32/kde-tablette-outils/releases/latest), built for Linux x86-64.
+
 ```bash
 git clone https://github.com/glime32/kde-tablette-outils
 cd kde-tablette-outils
